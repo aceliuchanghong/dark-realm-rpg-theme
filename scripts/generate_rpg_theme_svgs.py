@@ -57,6 +57,143 @@ PAL: Dict[str, str] = {
     "8": "#d6ccb8", "9": "#a39885",
 }
 
+# Daylight / Light-mode sprite palette (soft warm ink outlines + richer VFX contrast on bright sky)
+PAL_LIGHT: Dict[str, str] = dict(PAL)
+PAL_LIGHT.update({
+    "k": "#241f2b", "K": "#332d3d",
+    "A": "#e89b1e", "w": "#fff7d9",
+    "y": "#259ec4", "Y": "#7cdaf0",
+    "l": "#358f55", "L": "#5ec47c", "j": "#9ce6aa",
+    "2": "#cbd4e3", "3": "#f0f4fa",
+    "8": "#e8dfd0", "9": "#b5a892",
+})
+
+# Exact hex remap from dark night environment -> sunlit Zelda daylight overworld
+COLOR_MAP_LIGHT: Dict[str, str] = {
+    # Base background & Home fade target
+    "#0d0f17": "#f5f0e4",
+    # Sky & horizon (bright azure daylight)
+    "#080b14": "#84bfe6",
+    "#0f1424": "#c8e3f5",
+    "#111626": "#8faec9",
+    "#182038": "#a9c4dc",
+    "#7e88a6": "#ffffff",
+    "#c7e2f2": "#eef6fc",
+    "#f2c46d": "#ffe285",
+    # Continent base meadow
+    "#121622": "#e6dcc6",
+    # Fire Caldera (warm terracotta volcanic rock)
+    "#1f1214": "#d9b398",
+    "#291618": "#c79477",
+    "#331b1b": "#b3765b",
+    "#42211d": "#9e634b",
+    "#42211b": "#9e634b",
+    "#211214": "#cc9c82",
+    "#261416": "#cc9c82",
+    "#542a20": "#8f533b",
+    "#211216": "#7a4a42",
+    "#2e181c": "#945a4e",
+    "#422124": "#ab6b5c",
+    "#2b2a38": "#d6d1cb",
+    "#2d2530": "#827370",
+    "#4a3c4d": "#9e8d89",
+    "#2a232e": "#827370",
+    "#45394a": "#9e8d89",
+    "#191012": "#e3c7b1",
+    # Obsidian Dragon Spire (dramatic dark brooding bastion in sunlit world!)
+    "#171324": "#52486b",
+    "#201833": "#403759",
+    "#2e2247": "#5f527d",
+    "#14101f": "#332a4a",
+    "#381c2c": "#5e364c",
+    "#161421": "#2a223d",
+    "#221e33": "#3b3154",
+    "#3a3552": "#5d507d",
+    "#191626": "#2f2645",
+    "#262238": "#40355c",
+    "#423a5e": "#65568a",
+    "#171421": "#2e2642",
+    "#171424": "#342a4a",
+    "#272238": "#43385e",
+    "#362f4d": "#594c78",
+    "#12101c": "#3a3152",
+    "#1b1729": "#4b4069",
+    "#2c2540": "#695b8c",
+    # Elderwood Canopy / Forest (lush sunlit meadow greens)
+    "#0e1f1c": "#c6deb3",
+    "#132b26": "#aad097",
+    "#1b3d33": "#8abf7c",
+    "#244d3e": "#74ab68",
+    "#0f241f": "#99c487",
+    "#30664d": "#5b9453",
+    "#0c1b18": "#d2e6c3",
+    "#0d1f1a": "#99c487",
+    "#20473a": "#74ab68",
+    "#153028": "#99c487",
+    # Stormspire Highland / Thunder (warm sunlit slate-gold plateau)
+    "#161a29": "#d9d2c1",
+    "#1e2438": "#c9c2b0",
+    "#262e47": "#b8b09c",
+    "#313b59": "#a19986",
+    "#1a1f30": "#d1cab8",
+    "#3d496e": "#8f8775",
+    "#121624": "#e0d9c8",
+    "#1f263b": "#b8b09c",
+    "#2b3552": "#a19986",
+    "#171c2b": "#d1cab8",
+    # Shattered Seal Plaza & stone roads (warm limestone)
+    "#1a1e2e": "#ded5c0",
+    "#24293d": "#ccc1a7",
+    "#313854": "#b8ab8f",
+    "#212538": "#d6cbb2",
+    "#24293b": "#7c8396",
+    "#353d57": "#959db0",
+    "#4e587a": "#aeb6c7",
+    "#6e799c": "#ced5e3",
+    # Moonlake Sanctum / Water (sparkling turquoise daylight lake & marble)
+    "#102130": "#b8e1ed",
+    "#143047": "#8fd0e3",
+    "#194261": "#63b8d4",
+    "#215678": "#49a2bf",
+    "#0f2738": "#7ec6db",
+    "#2d6e94": "#3a8faf",
+    "#0f2b3d": "#79c4db",
+    "#184661": "#54adc9",
+    "#256e8f": "#3391b5",
+    "#1c102e": "#3c2d5c",
+    "#2a3548": "#b9c7d4",
+    "#5c7594": "#d3dfe8",
+    "#89adc7": "#e8eff5",
+    "#3c4d66": "#9fb1c2",
+    "#0d1c29": "#c5e6f0",
+    "#0d2233": "#7ec6db",
+    "#15344d": "#54adc9",
+    "#1e4b6b": "#3a8faf",
+    # Lower cliff fade into #f5f0e4 (exact match to Light background!)
+    "#2a3147": "#c7bca5",
+    "#1a1f30_cliff": "#d9cfba",
+    "#131724": "#e6decc",
+    "#0f121c": "#ede7d8",
+    "#2d354f": "#b5a990",
+    "#4d5980": "#e3d9c3",
+    "#151926": "#dcd2bd",
+    "#151a29": "#d9cfba",
+    "#1c2336": "#d6ccb8",
+    "#29334d": "#cfc5b0",
+    # Chat reading corridor flagstones (ultra-subtle warm parchment tiles)
+    "#10131e": "#ebe3d2",
+    "#161b29": "#e0d6c1",
+    "#141827": "#e3d9c3",
+    "#1d2438": "#cfc4ac",
+    "#1d2233": "#ccc1a8",
+    # Softened moon curse shadow on daylight sun
+    "#090b12": "#35294d",
+    # Warm timber wood contrast
+    "#382218": "#5e3c27",
+    "#5c3926": "#7d5034",
+    "#855635": "#a86f47",
+}
+
 
 def hex_to_rgb(h: str) -> Tuple[int, int, int]:
     h = h.lstrip("#")
@@ -172,13 +309,20 @@ def pixel_paths(
 
 
 class RectBatch:
-    def __init__(self, canvas: Optional[PixelCanvas] = None):
+    def __init__(self, canvas: Optional[PixelCanvas] = None, color_map: Optional[Dict[str, str]] = None):
         self.canvas = canvas
+        self.color_map = color_map
         self.groups: Dict[Tuple[str, Optional[float]], List[str]] = defaultdict(list)
+
+    def _map(self, fill: str) -> str:
+        if self.color_map and fill:
+            return self.color_map.get(fill, fill)
+        return fill
 
     def add(self, x: int, y: int, w: int, h: int, fill: str, opacity: Optional[float] = None) -> None:
         if w <= 0 or h <= 0 or not fill:
             return
+        fill = self._map(fill)
         if self.canvas is not None:
             self.canvas.fill_rect(x, y, w, h, fill, 1.0 if opacity is None else opacity)
         op_key = None if (opacity is None or opacity >= 0.999) else round(opacity, 2)
@@ -1305,11 +1449,13 @@ def npc_walk_pair(
     preview_ox: int = 0,
     preview_oy: int = 0,
     preview_face_r: bool = True,
+    shadow_col: str = "#06070c",
+    shadow_op: float = 0.5,
 ) -> str:
     if canvas is not None:
-        canvas.fill_rect(preview_ox + 2, preview_oy + h - 3, w - 4, 2, "#06070c", 0.5)
+        canvas.fill_rect(preview_ox + 2, preview_oy + h - 3, w - 4, 2, shadow_col, shadow_op)
         canvas.blit_grid(fa, pal, preview_ox, preview_oy, flip_x=(not preview_face_r))
-    sh = rect(2, h - 3, w - 4, 2, "#06070c", 0.5)
+    sh = rect(2, h - 3, w - 4, 2, shadow_col, shadow_op)
     r_g = group(group(pixel_paths(fa, pal), cls="walk-a") + group(pixel_paths(fb, pal), cls="walk-b"), cls=face_r_cls)
     l_g = group(group(pixel_paths(fa, pal, flip_x=True), cls="walk-a") + group(pixel_paths(fb, pal, flip_x=True), cls="walk-b"), cls=face_l_cls)
     return sh + r_g + l_g
@@ -1375,17 +1521,32 @@ def build_logo(preview_path: Optional[Path] = None) -> str:
 # 2. HOME MAP SVG (480x270) — Organic Interconnected 4-Elemental World
 # ---------------------------------------------------------------------------
 
-def build_home_map(preview_path: Optional[Path] = None) -> str:
+def build_home_map(preview_path: Optional[Path] = None, light_mode: bool = False) -> str:
     rng = random.Random(2026)
-    canvas = PixelCanvas(480, 270, "#0d0f17") if preview_path else None
-    bg = RectBatch(canvas)
+    pal = PAL_LIGHT if light_mode else PAL
+    cmap = COLOR_MAP_LIGHT if light_mode else None
+    base_bg = "#f5f0e4" if light_mode else "#0d0f17"
+    sh_col = "#5e5345" if light_mode else "#06070c"
+    sh_op = 0.30 if light_mode else 0.50
+    canvas = PixelCanvas(480, 270, base_bg) if preview_path else None
+    bg = RectBatch(canvas, color_map=cmap)
 
     # ===== 1. SKY, ECLIPSE MOON & DISTANT MOUNTAIN RANGE =====
     bg.add(0, 0, 480, 270, "#0d0f17")
     bg.add(0, 0, 480, 22, "#080b14")
     bg.add(0, 14, 480, 12, "#0f1424")
-    for _ in range(48):
-        bg.add(rng.randint(4, 475), rng.randint(1, 14), 1, 1, rng.choice(["#7e88a6", "#c7e2f2", "#f2c46d"]), 0.6)
+    if light_mode:
+        # Fluffy sunlit pixel clouds across the azure sky
+        for cx, cy, cw in [(42, 6, 26), (118, 9, 32), (176, 5, 22), (318, 7, 28), (386, 5, 34), (446, 10, 20)]:
+            bg.ellipse(cx, cy, cw // 2, 3, "#ffffff", 0.92)
+            bg.ellipse(cx - 5, cy - 2, max(3, cw // 4), 2, "#ffffff", 0.95)
+            bg.add(cx - cw // 2 + 2, cy + 2, cw - 4, 1, "#dcebf5", 0.85)
+        # Radiant daylight sun ring partially eclipsed over the dark Dragon Spire
+        bg.ellipse(240, 11, 15, 9, "#ffe285", 0.45)
+        bg.ellipse(240, 11, 10, 7, "#ffcf4d", 0.90)
+    else:
+        for _ in range(48):
+            bg.add(rng.randint(4, 475), rng.randint(1, 14), 1, 1, rng.choice(["#7e88a6", "#c7e2f2", "#f2c46d"]), 0.6)
     # Eclipse Moon framed inside y=2..18
     bg.ellipse(240, 11, 12, 8, "#7a142d", 0.35)
     bg.ellipse(240, 11, 8, 6, "#d92b4c", 0.5)
@@ -1535,16 +1696,16 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     bg.add(122, 52, 2, 10, "#5c3926"); bg.add(128, 52, 2, 10, "#5c3926")
     bg.add(121, 54, 10, 2, "#855635")
     bg.add(124, 49, 1, 9, "#dfe6f2"); bg.add(127, 49, 1, 9, "#f7cb5e")
-    anvil_svg = pixel_paths(ANVIL, PAL, 99, 62, canvas=canvas)
-    brazier_fire_svg = pixel_paths(SEAL_BRAZIER, PAL, 141, 61, canvas=canvas)
+    anvil_svg = pixel_paths(ANVIL, pal, 99, 62, canvas=canvas)
+    brazier_fire_svg = pixel_paths(SEAL_BRAZIER, pal, 141, 61, canvas=canvas)
 
     # --- FOREST: ELDERWOOD CANOPY ---
     # Surrounding pine trees & organic thorn brambles
     forest_props_svg: List[str] = []
     for tx, ty in [(324, 28), (338, 22), (350, 32), (426, 26), (442, 20), (332, 68)]:
-        forest_props_svg.append(pixel_paths(PINE_TREE, PAL, tx, ty, canvas=canvas))
+        forest_props_svg.append(pixel_paths(PINE_TREE, pal, tx, ty, canvas=canvas))
     for bx, by in [(438, 36), (446, 48), (442, 62), (434, 72)]:
-        forest_props_svg.append(pixel_paths(THORN_BRAMBLE, PAL, bx, by, canvas=canvas))
+        forest_props_svg.append(pixel_paths(THORN_BRAMBLE, pal, bx, by, canvas=canvas))
     # Elven wooden walkway deck
     bg.add(334, 58, 92, 10, "#382218")
     for ex in range(336, 424, 5):
@@ -1555,8 +1716,8 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
         bg.add(mx, my, 4, 2, "#70d6eb")
         bg.add(mx + 1, my - 1, 2, 1, "#c2f7ff")
         bg.add(mx + 1, my + 2, 2, 2, "#c7e2f2")
-    brazier_forest_svg = pixel_paths(SEAL_BRAZIER, PAL, 329, 61, canvas=canvas)
-    world_tree_svg = pixel_paths(WORLD_TREE_CANOPY, PAL, 368, 24, canvas=canvas)
+    brazier_forest_svg = pixel_paths(SEAL_BRAZIER, pal, 329, 61, canvas=canvas)
+    world_tree_svg = pixel_paths(WORLD_TREE_CANOPY, pal, 368, 24, canvas=canvas)
 
     # --- THUNDER: STORMSPIRE HIGHLAND & HERO'S CAMP ---
     # Ruined knight stones + dead storm trees
@@ -1565,7 +1726,7 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     bg.add(30, 130, 1, 5, "#dfe6f2"); bg.add(29, 131, 3, 1, "#f7cb5e")  # ancient sword in stone
     thunder_props_svg: List[str] = []
     for dx, dy in [(46, 98), (160, 128), (118, 140)]:
-        thunder_props_svg.append(pixel_paths(DEAD_TREE, PAL, dx, dy, canvas=canvas))
+        thunder_props_svg.append(pixel_paths(DEAD_TREE, pal, dx, dy, canvas=canvas))
     # Vanguard banners
     for bx in (78, 132):
         bg.add(bx, 106, 2, 22, "#5c3926")
@@ -1576,9 +1737,9 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     bg.add(84, 128, 16, 8, "#5c3926")
     bg.add(86, 129, 12, 5, "#d9b382")
     bg.add(88, 130, 8, 2, "#6ca4f2")
-    brazier_thunder_svg = pixel_paths(SEAL_BRAZIER, PAL, 165, 113, canvas=canvas)
-    war_tent_svg = pixel_paths(WAR_TENT, PAL, 88, 106, canvas=canvas)
-    thunder_tower_svg = pixel_paths(THUNDER_TOWER, PAL, 138, 92, canvas=canvas)
+    brazier_thunder_svg = pixel_paths(SEAL_BRAZIER, pal, 165, 113, canvas=canvas)
+    war_tent_svg = pixel_paths(WAR_TENT, pal, 88, 106, canvas=canvas)
+    thunder_tower_svg = pixel_paths(THUNDER_TOWER, pal, 138, 92, canvas=canvas)
 
     # --- WATER: MOONLAKE SANCTUM ---
     # Terraced marble arc + glowing pool
@@ -1608,14 +1769,14 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     # Central Tide Crystal pedestal
     bg.add(376, 104, 14, 12, "#5c7594"); bg.add(378, 102, 10, 4, "#c7e2f2")
     bg.add(380, 92, 6, 11, "#70d6eb"); bg.add(382, 93, 2, 8, "#c2f7ff")
-    brazier_water_svg = pixel_paths(SEAL_BRAZIER, PAL, 305, 113, canvas=canvas)
+    brazier_water_svg = pixel_paths(SEAL_BRAZIER, pal, 305, 113, canvas=canvas)
 
     # --- CHRONICLER'S COVERED WAGON (Center Plaza) ---
     bg.add(210, 134, 20, 10, "#5c3926")
     bg.add(212, 127, 16, 8, "#d9b382")
     bg.add(214, 128, 12, 5, "#e8c4a0")
     bg.add(212, 143, 5, 4, "#382218"); bg.add(223, 143, 5, 4, "#382218")
-    chronicler_svg = pixel_paths(CHRONICLER, PAL, 244, 128, canvas=canvas)
+    chronicler_svg = pixel_paths(CHRONICLER, pal, 244, 128, canvas=canvas)
 
     # ===== 6. ANIMATION CSS (strictly XML-safe: no unescaped &) =====
     css = """
@@ -2110,90 +2271,90 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
             canvas.fill_rect(px - 1, py - 1, 3, 3, c2)
 
     # Dragon Spire entities (hidden during Grand Convergence handoff)
-    dragon_idle = group(group(pixel_paths(DRAGON_UP, PAL, 218, 22), cls="wing-a") + group(pixel_paths(DRAGON_DOWN, PAL, 218, 22), cls="wing-b"), cls="d-idle")
-    dragon_roar = group(pixel_paths(DRAGON_ROAR, PAL, 218, 22), cls="d-roar")
+    dragon_idle = group(group(pixel_paths(DRAGON_UP, pal, 218, 22), cls="wing-a") + group(pixel_paths(DRAGON_DOWN, pal, 218, 22), cls="wing-b"), cls="d-idle")
+    dragon_roar = group(pixel_paths(DRAGON_ROAR, pal, 218, 22), cls="d-roar")
     dragon_breath = group(rect(236, 48, 8, 18, "#d92b4c", 0.55) + rect(238, 48, 4, 20, "#ff617a", 0.8) + rect(239, 50, 2, 18, "#fff3c9", 0.9), cls="d-breath")
-    imp_sprite = group(pixel_paths(IMP_UP, PAL), cls="wing-a") + group(pixel_paths(IMP_DOWN, PAL), cls="wing-b")
+    imp_sprite = group(pixel_paths(IMP_UP, pal), cls="wing-a") + group(pixel_paths(IMP_DOWN, pal), cls="wing-b")
     parts.extend([group(dragon_idle + dragon_roar + dragon_breath, cls="raid-hide-dragon"), group(imp_sprite, cls="imp-l"), group(imp_sprite, cls="imp-r")])
     if canvas:
-        canvas.blit_grid(DRAGON_UP, PAL, 218, 22)
-        canvas.blit_grid(IMP_UP, PAL, 184, 24)
-        canvas.blit_grid(IMP_UP, PAL, 284, 24)
+        canvas.blit_grid(DRAGON_UP, pal, 218, 22)
+        canvas.blit_grid(IMP_UP, pal, 184, 24)
+        canvas.blit_grid(IMP_UP, pal, 284, 24)
 
     # Fire Realm entities
-    parts.append(group(group(pixel_paths(MAGMA_A, PAL), cls="flick-a") + group(pixel_paths(MAGMA_B, PAL), cls="flick-b"), cls="f-magma"))
-    parts.append(group(group(npc_walk_pair(DWARF_GUARD_A, DWARF_GUARD_B, PAL, "f-gd-fl", "f-gd-fr", 14, 16, canvas, 50, 50, False), cls="f-guard-pos"), cls="raid-hide-elder"))
+    parts.append(group(group(pixel_paths(MAGMA_A, pal), cls="flick-a") + group(pixel_paths(MAGMA_B, pal), cls="flick-b"), cls="f-magma"))
+    parts.append(group(group(npc_walk_pair(DWARF_GUARD_A, DWARF_GUARD_B, pal, "f-gd-fl", "f-gd-fr", 14, 16, canvas, 50, 50, False, shadow_col=sh_col, shadow_op=sh_op), cls="f-guard-pos"), cls="raid-hide-elder"))
     parts.append(group(group(
-        group(npc_walk_pair(DWARF_SMITH_A, DWARF_SMITH_B, PAL, "f-sm-fl", "f-sm-fr", 14, 16), cls="f-sm-w")
-        + group(pixel_paths(DWARF_SMITH_UP, PAL), cls="f-sm-u")
-        + group(pixel_paths(DWARF_SMITH_DOWN, PAL), cls="f-sm-d")
-        + group(pixel_paths(BUB_SWORD, PAL, 2, -9), cls="f-bub"),
+        group(npc_walk_pair(DWARF_SMITH_A, DWARF_SMITH_B, pal, "f-sm-fl", "f-sm-fr", 14, 16, shadow_col=sh_col, shadow_op=sh_op), cls="f-sm-w")
+        + group(pixel_paths(DWARF_SMITH_UP, pal), cls="f-sm-u")
+        + group(pixel_paths(DWARF_SMITH_DOWN, pal), cls="f-sm-d")
+        + group(pixel_paths(BUB_SWORD, pal, 2, -9), cls="f-bub"),
         cls="f-smith-pos",
     ), cls="raid-hide-champ"))
     parts.append(group(rect(103, 59, 2, 2, "#fff3c9") + rect(107, 57, 2, 2, "#f7cb5e") + rect(100, 56, 1, 2, "#f06d2e"), cls="f-sparks"))
     if canvas:
-        canvas.blit_grid(MAGMA_A, PAL, 32, 54)
-        canvas.blit_grid(DWARF_SMITH_DOWN, PAL, 94, 52)
-        canvas.blit_grid(BUB_SWORD, PAL, 96, 43)
+        canvas.blit_grid(MAGMA_A, pal, 32, 54)
+        canvas.blit_grid(DWARF_SMITH_DOWN, pal, 94, 52)
+        canvas.blit_grid(BUB_SWORD, pal, 96, 43)
 
     # Forest Realm entities
-    parts.append(group(group(pixel_paths(GOBLIN_A, PAL, flip_x=True), cls="walk-a") + group(pixel_paths(GOBLIN_B, PAL, flip_x=True), cls="walk-b"), cls="e-goblin"))
+    parts.append(group(group(pixel_paths(GOBLIN_A, pal, flip_x=True), cls="walk-a") + group(pixel_paths(GOBLIN_B, pal, flip_x=True), cls="walk-b"), cls="e-goblin"))
     parts.append(group(rect(0, 0, 8, 2, "#8ce09b") + rect(6, -1, 2, 4, "#c9ffcb"), cls="e-arrow"))
     parts.append(group(group(
-        group(npc_walk_pair(ELF_ARCHER_A, ELF_ARCHER_B, PAL, "e-ar-fl", "e-ar-fr", 14, 18), cls="e-ar-w")
-        + group(pixel_paths(ELF_ARCHER_SHOOT, PAL), cls="e-ar-s")
-        + group(pixel_paths(BUB_EXCL, PAL, 2, -9), cls="e-bub"),
+        group(npc_walk_pair(ELF_ARCHER_A, ELF_ARCHER_B, pal, "e-ar-fl", "e-ar-fr", 14, 18, shadow_col=sh_col, shadow_op=sh_op), cls="e-ar-w")
+        + group(pixel_paths(ELF_ARCHER_SHOOT, pal), cls="e-ar-s")
+        + group(pixel_paths(BUB_EXCL, pal, 2, -9), cls="e-bub"),
         cls="e-arch-pos",
     ), cls="raid-hide-champ"))
-    parts.append(group(group(pixel_paths(ELF_DRUID_A, PAL, 356, 46), cls="e-dr-idle") + group(pixel_paths(ELF_DRUID_CAST, PAL, 356, 46), cls="e-dr-cast"), cls="raid-hide-elder"))
-    fairy_sp = group(pixel_paths(FAIRY_A, PAL), cls="wing-a") + group(pixel_paths(FAIRY_B, PAL), cls="wing-b")
+    parts.append(group(group(pixel_paths(ELF_DRUID_A, pal, 356, 46), cls="e-dr-idle") + group(pixel_paths(ELF_DRUID_CAST, pal, 356, 46), cls="e-dr-cast"), cls="raid-hide-elder"))
+    fairy_sp = group(pixel_paths(FAIRY_A, pal), cls="wing-a") + group(pixel_paths(FAIRY_B, pal), cls="wing-b")
     parts.extend([group(fairy_sp, cls="fairy-1"), group(fairy_sp, cls="fairy-2")])
     if canvas:
-        canvas.blit_grid(ELF_DRUID_CAST, PAL, 356, 46)
-        canvas.blit_grid(ELF_ARCHER_SHOOT, PAL, 396, 48)
-        canvas.blit_grid(GOBLIN_A, PAL, 428, 52, flip_x=True)
-        canvas.blit_grid(FAIRY_A, PAL, 376, 22)
-        canvas.blit_grid(FAIRY_A, PAL, 412, 26)
+        canvas.blit_grid(ELF_DRUID_CAST, pal, 356, 46)
+        canvas.blit_grid(ELF_ARCHER_SHOOT, pal, 396, 48)
+        canvas.blit_grid(GOBLIN_A, pal, 428, 52, flip_x=True)
+        canvas.blit_grid(FAIRY_A, pal, 376, 22)
+        canvas.blit_grid(FAIRY_A, pal, 412, 26)
         canvas.fill_rect(412, 54, 8, 2, "#8ce09b")
 
     # Thunder Realm entities
     parts.append(group(rect(147, 56, 3, 24, "#fff3c9") + rect(144, 72, 4, 22, "#70d6eb") + rect(146, 86, 3, 14, "#f7cb5e"), cls="h-bolt"))
-    parts.append(group(group(pixel_paths(SKEL_A, PAL), cls="walk-a") + group(pixel_paths(SKEL_B, PAL), cls="walk-b"), cls="h-skel"))
+    parts.append(group(group(pixel_paths(SKEL_A, pal), cls="walk-a") + group(pixel_paths(SKEL_B, pal), cls="walk-b"), cls="h-skel"))
     parts.append(group(rect(0, 0, 12, 3, "#f7cb5e") + rect(2, 1, 8, 1, "#fff3c9"), cls="h-beam"))
     parts.append(group(group(
-        group(npc_walk_pair(HERO_A, HERO_B, PAL, "h-fl", "h-fr", 15, 18), cls="h-w")
-        + group(pixel_paths(HERO_BEAM, PAL, flip_x=True), cls="h-b")
-        + group(pixel_paths(BUB_SWORD, PAL, 3, -9), cls="h-bub"),
+        group(npc_walk_pair(HERO_A, HERO_B, pal, "h-fl", "h-fr", 15, 18, shadow_col=sh_col, shadow_op=sh_op), cls="h-w")
+        + group(pixel_paths(HERO_BEAM, pal, flip_x=True), cls="h-b")
+        + group(pixel_paths(BUB_SWORD, pal, 3, -9), cls="h-bub"),
         cls="h-pos",
     ), cls="raid-hide-champ"))
-    parts.append(group(group(pixel_paths(CLERIC_A, PAL, 114, 120), cls="cl-idle") + group(pixel_paths(CLERIC_CAST, PAL, 114, 120), cls="cl-cast"), cls="raid-hide-elder"))
-    parts.append(group(pixel_paths(WISP_THUNDER, PAL), cls="wisp-t"))
+    parts.append(group(group(pixel_paths(CLERIC_A, pal, 114, 120), cls="cl-idle") + group(pixel_paths(CLERIC_CAST, pal, 114, 120), cls="cl-cast"), cls="raid-hide-elder"))
+    parts.append(group(pixel_paths(WISP_THUNDER, pal), cls="wisp-t"))
     if canvas:
-        canvas.blit_grid(SKEL_A, PAL, 40, 121)
-        canvas.blit_grid(HERO_BEAM, PAL, 64, 120, flip_x=True)
-        canvas.blit_grid(CLERIC_CAST, PAL, 114, 120)
-        canvas.blit_grid(WISP_THUNDER, PAL, 134, 92)
+        canvas.blit_grid(SKEL_A, pal, 40, 121)
+        canvas.blit_grid(HERO_BEAM, pal, 64, 120, flip_x=True)
+        canvas.blit_grid(CLERIC_CAST, pal, 114, 120)
+        canvas.blit_grid(WISP_THUNDER, pal, 134, 92)
         canvas.fill_rect(48, 126, 12, 3, "#f7cb5e")
 
     # Water Realm entities
-    parts.append(group(group(pixel_paths(JELLY_A, PAL), cls="flick-a") + group(pixel_paths(JELLY_B, PAL), cls="flick-b"), cls="w-jelly"))
+    parts.append(group(group(pixel_paths(JELLY_A, pal), cls="flick-a") + group(pixel_paths(JELLY_B, pal), cls="flick-b"), cls="w-jelly"))
     parts.append(group(rect(0, 0, 14, 4, "#70d6eb", 0.7) + rect(2, 1, 10, 2, "#c2f7ff", 0.9), cls="w-wave"))
-    parts.append(group(group(npc_walk_pair(MER_GUARD_A, MER_GUARD_B, PAL, "w-fl", "w-fr", 15, 18) + group(pixel_paths(BUB_EXCL, PAL, 3, -9), cls="w-bub-e"), cls="w-guard-pos"), cls="raid-hide-champ"))
-    parts.append(group(group(pixel_paths(MER_SINGER_A, PAL, 356, 106), cls="w-s-idle") + group(pixel_paths(MER_SINGER_SING, PAL, 356, 106), cls="w-s-sing") + group(pixel_paths(BUB_MUSIC, PAL, 358, 97), cls="w-bub-m"), cls="raid-hide-elder"))
-    parts.append(group(pixel_paths(BUBBLE_WISP, PAL, 336, 112), cls="bw-1"))
-    parts.append(group(pixel_paths(BUBBLE_WISP, PAL, 424, 110), cls="bw-2"))
+    parts.append(group(group(npc_walk_pair(MER_GUARD_A, MER_GUARD_B, pal, "w-fl", "w-fr", 15, 18, shadow_col=sh_col, shadow_op=sh_op) + group(pixel_paths(BUB_EXCL, pal, 3, -9), cls="w-bub-e"), cls="w-guard-pos"), cls="raid-hide-champ"))
+    parts.append(group(group(pixel_paths(MER_SINGER_A, pal, 356, 106), cls="w-s-idle") + group(pixel_paths(MER_SINGER_SING, pal, 356, 106), cls="w-s-sing") + group(pixel_paths(BUB_MUSIC, pal, 358, 97), cls="w-bub-m"), cls="raid-hide-elder"))
+    parts.append(group(pixel_paths(BUBBLE_WISP, pal, 336, 112), cls="bw-1"))
+    parts.append(group(pixel_paths(BUBBLE_WISP, pal, 424, 110), cls="bw-2"))
     if canvas:
-        canvas.blit_grid(MER_SINGER_SING, PAL, 356, 106)
-        canvas.blit_grid(MER_GUARD_A, PAL, 400, 106)
-        canvas.blit_grid(JELLY_A, PAL, 426, 120)
-        canvas.blit_grid(BUBBLE_WISP, PAL, 336, 112)
-        canvas.blit_grid(BUB_MUSIC, PAL, 358, 97)
+        canvas.blit_grid(MER_SINGER_SING, pal, 356, 106)
+        canvas.blit_grid(MER_GUARD_A, pal, 400, 106)
+        canvas.blit_grid(JELLY_A, pal, 426, 120)
+        canvas.blit_grid(BUBBLE_WISP, pal, 336, 112)
+        canvas.blit_grid(BUB_MUSIC, pal, 358, 97)
 
     # Grand-tour Spirit Messenger + Chronicler alert during Plaza Rendezvous
-    parts.append(group(group(pixel_paths(SPIRIT_MSG_A, PAL), cls="wing-a") + group(pixel_paths(SPIRIT_MSG_B, PAL), cls="wing-b"), cls="spirit-tour"))
-    parts.append(group(pixel_paths(BUB_EXCL, PAL, 246, 119), cls="chronicler-alert"))
+    parts.append(group(group(pixel_paths(SPIRIT_MSG_A, pal), cls="wing-a") + group(pixel_paths(SPIRIT_MSG_B, pal), cls="wing-b"), cls="spirit-tour"))
+    parts.append(group(pixel_paths(BUB_EXCL, pal, 246, 119), cls="chronicler-alert"))
     if canvas:
-        canvas.blit_grid(SPIRIT_MSG_A, PAL, 236, 66)
+        canvas.blit_grid(SPIRIT_MSG_A, pal, 236, 66)
         canvas.save_png(preview_path, scale=2)
 
     # ===== 8. RARE 6-ACT GRAND CONVERGENCE LAYERS (163s prime, delay -114s) =====
@@ -2223,60 +2384,60 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     parts.append(group(ecl_rb.to_svg(), cls="raid-eclipse-gold"))
 
     dawn_rb = RectBatch()
-    dawn_rb.add(0, 0, 480, 26, "#f7cb5e", 0.12)
-    dawn_rb.ellipse(240, 32, 110, 42, "#f7cb5e", 0.12)
-    dawn_rb.ellipse(240, 40, 62, 28, "#fff3c9", 0.16)
+    dawn_rb.add(0, 0, 480, 26, "#f7cb5e", 0.22 if light_mode else 0.12)
+    dawn_rb.ellipse(240, 32, 110, 42, "#f7cb5e", 0.18 if light_mode else 0.12)
+    dawn_rb.ellipse(240, 40, 62, 28, "#fff3c9", 0.26 if light_mode else 0.16)
     parts.append(group(dawn_rb.to_svg(), cls="raid-dawn"))
 
     # Act 2: Dedicated face-to-face Elder/Companion Farewell scenes + Elemental Blessing Rings
     elders_farewell = (
         # Fire: Dwarf Shieldbearer facing right <-> Dwarf Smith at (66,50)
-        pixel_paths(DWARF_GUARD_A, PAL, 48, 50)
-        + group(pixel_paths(BUB_SWORD, PAL, 50, 40), cls="fare-bub")
-        + group(pixel_paths(VFX_BLESS_RING_FIRE, PAL, 65, 58), cls="bless-ring")
+        pixel_paths(DWARF_GUARD_A, pal, 48, 50)
+        + group(pixel_paths(BUB_SWORD, pal, 50, 40), cls="fare-bub")
+        + group(pixel_paths(VFX_BLESS_RING_FIRE, pal, 65, 58), cls="bless-ring")
         # Forest: Elven Elder Druid raising crystal staff <-> Elven Archer at (374,48)
-        + pixel_paths(ELF_DRUID_CAST, PAL, 356, 46)
-        + group(pixel_paths(BUB_SPARK, PAL, 358, 36), cls="fare-bub")
-        + group(pixel_paths(VFX_BLESS_RING_FOREST, PAL, 373, 56), cls="bless-ring")
+        + pixel_paths(ELF_DRUID_CAST, pal, 356, 46)
+        + group(pixel_paths(BUB_SPARK, pal, 358, 36), cls="fare-bub")
+        + group(pixel_paths(VFX_BLESS_RING_FOREST, pal, 373, 56), cls="bless-ring")
         # Thunder: Companion Cleric facing left toward Hero at (96,120)
-        + pixel_paths(CLERIC_CAST, PAL, 114, 120, flip_x=True)
-        + group(pixel_paths(BUB_SPARK, PAL, 116, 110), cls="fare-bub")
-        + group(pixel_paths(VFX_BLESS_RING_THUNDER, PAL, 96, 128), cls="bless-ring")
+        + pixel_paths(CLERIC_CAST, pal, 114, 120, flip_x=True)
+        + group(pixel_paths(BUB_SPARK, pal, 116, 110), cls="fare-bub")
+        + group(pixel_paths(VFX_BLESS_RING_THUNDER, pal, 96, 128), cls="bless-ring")
         # Water: Tide Singer singing <-> Tide Guardian at (374,106)
-        + pixel_paths(MER_SINGER_SING, PAL, 356, 106)
-        + group(pixel_paths(BUB_MUSIC, PAL, 358, 96), cls="fare-bub")
-        + group(pixel_paths(VFX_BLESS_RING_WATER, PAL, 373, 114), cls="bless-ring")
+        + pixel_paths(MER_SINGER_SING, pal, 356, 106)
+        + group(pixel_paths(BUB_MUSIC, pal, 358, 96), cls="fare-bub")
+        + group(pixel_paths(VFX_BLESS_RING_WATER, pal, 373, 114), cls="bless-ring")
     )
     parts.append(group(elders_farewell, cls="elder-farewell"))
 
     # Boss under multi-phase assault (roaring + shaking + white hit-flash)
     parts.append(group(
-        pixel_paths(DRAGON_ROAR, PAL, 218, 22)
+        pixel_paths(DRAGON_ROAR, pal, 218, 22)
         + group(rect(222, 26, 36, 22, "#fff3c9"), cls="raid-boss-flash"),
         cls="raid-boss",
     ))
 
     # Phase 1: Dragon tapered dark crimson breath vs Tide Guardian curved Water Barrier Dome
-    parts.append(group(pixel_paths(VFX_DRAGON_BREATH, PAL, 226, 34), cls="raid-dragon-breath"))
-    parts.append(group(pixel_paths(VFX_WATER_DOME, PAL, 221, 41), cls="raid-water-dome"))
+    parts.append(group(pixel_paths(VFX_DRAGON_BREATH, pal, 226, 34), cls="raid-dragon-breath"))
+    parts.append(group(pixel_paths(VFX_WATER_DOME, pal, 221, 41), cls="raid-water-dome"))
 
     # Phase 1.5: 3 Elemental Infusion Orbs flying into Hero's raised blade (232,50)
     parts.append(group(rect(-2, -2, 5, 5, "#f06d2e") + rect(-1, -1, 3, 3, "#fff3c9"), cls="inf-fire"))
     parts.append(group(rect(-2, -2, 5, 5, "#58b073") + rect(-1, -1, 3, 3, "#c9ffcb"), cls="inf-forest"))
     parts.append(group(rect(-2, -2, 5, 5, "#70d6eb") + rect(-1, -1, 3, 3, "#c2f7ff"), cls="inf-water"))
-    parts.append(group(pixel_paths(VFX_IMPACT_STAR, PAL, 225, 44), cls="hero-charge"))
+    parts.append(group(pixel_paths(VFX_IMPACT_STAR, pal, 225, 44), cls="hero-charge"))
 
     # Phase 2: Sleek Pixel-Art Finishing Combo VFX
-    parts.append(group(pixel_paths(VFX_FIRE_WAVE, PAL, 210, 34), cls="raid-fire-a"))
-    parts.append(group(pixel_paths(VFX_FIRE_WAVE, PAL, 202, 40), cls="raid-fire-b"))
-    parts.append(group(pixel_paths(VFX_SPIRIT_ARROW, PAL, 0, 0, flip_x=True), cls="raid-arr-1"))
-    parts.append(group(pixel_paths(VFX_SPIRIT_ARROW, PAL, 0, 0, flip_x=True), cls="raid-arr-2"))
+    parts.append(group(pixel_paths(VFX_FIRE_WAVE, pal, 210, 34), cls="raid-fire-a"))
+    parts.append(group(pixel_paths(VFX_FIRE_WAVE, pal, 202, 40), cls="raid-fire-b"))
+    parts.append(group(pixel_paths(VFX_SPIRIT_ARROW, pal, 0, 0, flip_x=True), cls="raid-arr-1"))
+    parts.append(group(pixel_paths(VFX_SPIRIT_ARROW, pal, 0, 0, flip_x=True), cls="raid-arr-2"))
     # Sky lightning + tapered Golden Crescent Cross-Slash + 8-point Impact Stars
     bolt_svg = rect(238, 0, 3, 24, "#fff3c9") + rect(236, 8, 3, 14, "#70d6eb") + rect(241, 10, 3, 12, "#f7cb5e")
     parts.append(group(bolt_svg, cls="raid-sky-bolt"))
-    parts.append(group(pixel_paths(VFX_CRESCENT_SLASH, PAL, 226, 26), cls="raid-crescent"))
-    parts.append(group(pixel_paths(VFX_IMPACT_STAR, PAL, 218, 30) + pixel_paths(VFX_IMPACT_STAR, PAL, 240, 34), cls="raid-imp-1"))
-    parts.append(group(pixel_paths(VFX_IMPACT_CYAN, PAL, 244, 30) + pixel_paths(VFX_IMPACT_STAR, PAL, 232, 24), cls="raid-imp-2"))
+    parts.append(group(pixel_paths(VFX_CRESCENT_SLASH, pal, 226, 26), cls="raid-crescent"))
+    parts.append(group(pixel_paths(VFX_IMPACT_STAR, pal, 218, 30) + pixel_paths(VFX_IMPACT_STAR, pal, 240, 34), cls="raid-imp-1"))
+    parts.append(group(pixel_paths(VFX_IMPACT_CYAN, pal, 244, 30) + pixel_paths(VFX_IMPACT_STAR, pal, 232, 24), cls="raid-imp-2"))
 
     # Sequential Golden Seal Chains (Beat A -> Beat B + central lock rune)
     chain_a_rb = RectBatch()
@@ -2310,42 +2471,42 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
     # The 4 Storming Champions with stride-bob, farewell poses, combat poses, Hero Jump Slash, rally/defense/victory bubbles
     ch_dwarf = group(
         rect(0, 13, 14, 3, "#f06d2e", 0.42)
-        + group(pixel_paths(DWARF_SMITH_A, PAL, flip_x=True) + group(pixel_paths(BUB_HEART, PAL, 2, -9), cls="fare-bub"), cls="raid-dw-fare")
-        + group(group(group(pixel_paths(DWARF_SMITH_A, PAL), cls="walk-a") + group(pixel_paths(DWARF_SMITH_B, PAL), cls="walk-b"), cls="stride-bob"), cls="raid-dw-walk")
-        + group(pixel_paths(DWARF_SMITH_UP, PAL), cls="raid-dw-atk")
-        + group(pixel_paths(BUB_SWORD, PAL, 2, -9), cls="raid-rally-bub")
-        + group(pixel_paths(BUB_EXCL, PAL, 2, -9), cls="raid-def-bub")
-        + group(pixel_paths(BUB_SWORD, PAL, 2, -9), cls="raid-vic-bub"),
+        + group(pixel_paths(DWARF_SMITH_A, pal, flip_x=True) + group(pixel_paths(BUB_HEART, pal, 2, -9), cls="fare-bub"), cls="raid-dw-fare")
+        + group(group(group(pixel_paths(DWARF_SMITH_A, pal), cls="walk-a") + group(pixel_paths(DWARF_SMITH_B, pal), cls="walk-b"), cls="stride-bob"), cls="raid-dw-walk")
+        + group(pixel_paths(DWARF_SMITH_UP, pal), cls="raid-dw-atk")
+        + group(pixel_paths(BUB_SWORD, pal, 2, -9), cls="raid-rally-bub")
+        + group(pixel_paths(BUB_EXCL, pal, 2, -9), cls="raid-def-bub")
+        + group(pixel_paths(BUB_SWORD, pal, 2, -9), cls="raid-vic-bub"),
         cls="raid-dwarf",
     )
     ch_elf = group(
         rect(0, 15, 14, 3, "#58b073", 0.42)
-        + group(pixel_paths(ELF_ARCHER_A, PAL, flip_x=True) + group(pixel_paths(BUB_HEART, PAL, 2, -9), cls="fare-bub"), cls="raid-dw-fare")
-        + group(group(group(pixel_paths(ELF_ARCHER_A, PAL, flip_x=True), cls="walk-a") + group(pixel_paths(ELF_ARCHER_B, PAL, flip_x=True), cls="walk-b"), cls="stride-bob"), cls="raid-el-walk")
-        + group(pixel_paths(ELF_ARCHER_SHOOT, PAL, flip_x=True), cls="raid-el-atk")
-        + group(pixel_paths(BUB_SPARK, PAL, 2, -9), cls="raid-rally-bub")
-        + group(pixel_paths(BUB_EXCL, PAL, 2, -9), cls="raid-def-bub")
-        + group(pixel_paths(BUB_STAR, PAL, 2, -9), cls="raid-vic-bub"),
+        + group(pixel_paths(ELF_ARCHER_A, pal, flip_x=True) + group(pixel_paths(BUB_HEART, pal, 2, -9), cls="fare-bub"), cls="raid-dw-fare")
+        + group(group(group(pixel_paths(ELF_ARCHER_A, pal, flip_x=True), cls="walk-a") + group(pixel_paths(ELF_ARCHER_B, pal, flip_x=True), cls="walk-b"), cls="stride-bob"), cls="raid-el-walk")
+        + group(pixel_paths(ELF_ARCHER_SHOOT, pal, flip_x=True), cls="raid-el-atk")
+        + group(pixel_paths(BUB_SPARK, pal, 2, -9), cls="raid-rally-bub")
+        + group(pixel_paths(BUB_EXCL, pal, 2, -9), cls="raid-def-bub")
+        + group(pixel_paths(BUB_STAR, pal, 2, -9), cls="raid-vic-bub"),
         cls="raid-elf",
     )
     ch_hero = group(
         rect(0, 15, 15, 3, "#f7cb5e", 0.48)
-        + group(group(group(pixel_paths(HERO_A, PAL), cls="walk-a") + group(pixel_paths(HERO_B, PAL), cls="walk-b"), cls="stride-bob"), cls="raid-he-walk")
-        + group(pixel_paths(HERO_BEAM, PAL), cls="raid-he-atk")
-        + group(pixel_paths(HERO_JUMP_SLASH, PAL), cls="raid-he-jump")
-        + group(pixel_paths(BUB_SWORD, PAL, 3, -9), cls="fare-bub")
-        + group(pixel_paths(BUB_SWORD, PAL, 3, -9), cls="raid-rally-bub")
-        + group(pixel_paths(BUB_STAR, PAL, 3, -9), cls="raid-vic-bub"),
+        + group(group(group(pixel_paths(HERO_A, pal), cls="walk-a") + group(pixel_paths(HERO_B, pal), cls="walk-b"), cls="stride-bob"), cls="raid-he-walk")
+        + group(pixel_paths(HERO_BEAM, pal), cls="raid-he-atk")
+        + group(pixel_paths(HERO_JUMP_SLASH, pal), cls="raid-he-jump")
+        + group(pixel_paths(BUB_SWORD, pal, 3, -9), cls="fare-bub")
+        + group(pixel_paths(BUB_SWORD, pal, 3, -9), cls="raid-rally-bub")
+        + group(pixel_paths(BUB_STAR, pal, 3, -9), cls="raid-vic-bub"),
         cls="raid-hero",
     )
     ch_mer = group(
         rect(0, 15, 15, 3, "#70d6eb", 0.42)
-        + group(pixel_paths(MER_GUARD_A, PAL, flip_x=True) + group(pixel_paths(BUB_HEART, PAL, 3, -9), cls="fare-bub"), cls="raid-dw-fare")
-        + group(group(group(pixel_paths(MER_GUARD_A, PAL, flip_x=True), cls="walk-a") + group(pixel_paths(MER_GUARD_B, PAL, flip_x=True), cls="walk-b"), cls="stride-bob"), cls="raid-el-walk")
-        + group(pixel_paths(MER_GUARD_A, PAL, flip_x=True), cls="raid-el-atk")
-        + group(pixel_paths(BUB_SPARK, PAL, 3, -9), cls="raid-rally-bub")
-        + group(pixel_paths(BUB_SPARK, PAL, 3, -9), cls="raid-def-bub")
-        + group(pixel_paths(BUB_HEART, PAL, 3, -9), cls="raid-vic-bub"),
+        + group(pixel_paths(MER_GUARD_A, pal, flip_x=True) + group(pixel_paths(BUB_HEART, pal, 3, -9), cls="fare-bub"), cls="raid-dw-fare")
+        + group(group(group(pixel_paths(MER_GUARD_A, pal, flip_x=True), cls="walk-a") + group(pixel_paths(MER_GUARD_B, pal, flip_x=True), cls="walk-b"), cls="stride-bob"), cls="raid-el-walk")
+        + group(pixel_paths(MER_GUARD_A, pal, flip_x=True), cls="raid-el-atk")
+        + group(pixel_paths(BUB_SPARK, pal, 3, -9), cls="raid-rally-bub")
+        + group(pixel_paths(BUB_SPARK, pal, 3, -9), cls="raid-def-bub")
+        + group(pixel_paths(BUB_HEART, pal, 3, -9), cls="raid-vic-bub"),
         cls="raid-mer",
     )
     parts.extend([ch_dwarf, ch_elf, ch_hero, ch_mer])
@@ -2355,45 +2516,45 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
         base_buf = bytearray(canvas.buf)
 
         def make_snap(filename: str) -> Tuple[PixelCanvas, RectBatch, Path]:
-            sc = PixelCanvas(480, 270, "#0d0f17")
+            sc = PixelCanvas(480, 270, base_bg)
             sc.buf[:] = base_buf
             return sc, RectBatch(sc), preview_path.with_name(filename)
 
         # 1. Act 2: Elder/Companion Farewells & Blessing Rings
-        sc, sb, sp = make_snap("home_farewell_preview.png")
+        sc, sb, sp = make_snap("home_light_farewell_preview.png" if light_mode else "home_farewell_preview.png")
         draw_leyline_conduit(sb, [(146, 62), (176, 56), (206, 54)], "#f06d2e", "#fff3c9", wide=True)
         draw_leyline_conduit(sb, [(334, 62), (304, 56), (274, 54)], "#58b073", "#c9ffcb", wide=True)
         draw_leyline_conduit(sb, [(170, 114), (202, 92), (222, 66)], "#f7cb5e", "#fff3c9", wide=True)
         draw_leyline_conduit(sb, [(310, 114), (278, 92), (258, 66)], "#70d6eb", "#c2f7ff", wide=True)
         sb.ellipse(240, 122, 36, 23, "#f7cb5e", 0.22)
-        sc.blit_grid(DWARF_GUARD_A, PAL, 48, 50); sc.blit_grid(BUB_SWORD, PAL, 50, 40)
-        sc.blit_grid(DWARF_SMITH_A, PAL, 66, 50, flip_x=True); sc.blit_grid(BUB_HEART, PAL, 68, 41); sc.blit_grid(VFX_BLESS_RING_FIRE, PAL, 65, 55)
-        sc.blit_grid(ELF_DRUID_CAST, PAL, 356, 46); sc.blit_grid(BUB_SPARK, PAL, 358, 36)
-        sc.blit_grid(ELF_ARCHER_A, PAL, 374, 48, flip_x=True); sc.blit_grid(BUB_HEART, PAL, 376, 39); sc.blit_grid(VFX_BLESS_RING_FOREST, PAL, 373, 53)
-        sc.blit_grid(HERO_A, PAL, 96, 120); sc.blit_grid(BUB_SWORD, PAL, 99, 111); sc.blit_grid(VFX_BLESS_RING_THUNDER, PAL, 96, 125)
-        sc.blit_grid(CLERIC_CAST, PAL, 114, 120, flip_x=True); sc.blit_grid(BUB_SPARK, PAL, 116, 110)
-        sc.blit_grid(MER_SINGER_SING, PAL, 356, 106); sc.blit_grid(BUB_MUSIC, PAL, 358, 96)
-        sc.blit_grid(MER_GUARD_A, PAL, 374, 106, flip_x=True); sc.blit_grid(BUB_HEART, PAL, 377, 97); sc.blit_grid(VFX_BLESS_RING_WATER, PAL, 373, 111)
+        sc.blit_grid(DWARF_GUARD_A, pal, 48, 50); sc.blit_grid(BUB_SWORD, pal, 50, 40)
+        sc.blit_grid(DWARF_SMITH_A, pal, 66, 50, flip_x=True); sc.blit_grid(BUB_HEART, pal, 68, 41); sc.blit_grid(VFX_BLESS_RING_FIRE, pal, 65, 55)
+        sc.blit_grid(ELF_DRUID_CAST, pal, 356, 46); sc.blit_grid(BUB_SPARK, pal, 358, 36)
+        sc.blit_grid(ELF_ARCHER_A, pal, 374, 48, flip_x=True); sc.blit_grid(BUB_HEART, pal, 376, 39); sc.blit_grid(VFX_BLESS_RING_FOREST, pal, 373, 53)
+        sc.blit_grid(HERO_A, pal, 96, 120); sc.blit_grid(BUB_SWORD, pal, 99, 111); sc.blit_grid(VFX_BLESS_RING_THUNDER, pal, 96, 125)
+        sc.blit_grid(CLERIC_CAST, pal, 114, 120, flip_x=True); sc.blit_grid(BUB_SPARK, pal, 116, 110)
+        sc.blit_grid(MER_SINGER_SING, pal, 356, 106); sc.blit_grid(BUB_MUSIC, pal, 358, 96)
+        sc.blit_grid(MER_GUARD_A, pal, 374, 106, flip_x=True); sc.blit_grid(BUB_HEART, pal, 377, 97); sc.blit_grid(VFX_BLESS_RING_WATER, pal, 373, 111)
         sc.save_png(sp, scale=2)
 
         # 2. Act 4: Dragon Dark Breath blocked by Tide Guardian Water Dome
-        sc, sb, sp = make_snap("home_defense_preview.png")
+        sc, sb, sp = make_snap("home_light_defense_preview.png" if light_mode else "home_defense_preview.png")
         draw_leyline_conduit(sb, [(146, 62), (176, 56), (206, 54)], "#f06d2e", "#fff3c9", wide=True)
         draw_leyline_conduit(sb, [(334, 62), (304, 56), (274, 54)], "#58b073", "#c9ffcb", wide=True)
         draw_leyline_conduit(sb, [(170, 114), (202, 92), (222, 66)], "#f7cb5e", "#fff3c9", wide=True)
         draw_leyline_conduit(sb, [(310, 114), (278, 92), (258, 66)], "#70d6eb", "#c2f7ff", wide=True)
         sb.ellipse(240, 11, 16, 10, "#f7cb5e", 0.25)
-        sc.blit_grid(DRAGON_ROAR, PAL, 218, 22)
-        sc.blit_grid(VFX_DRAGON_BREATH, PAL, 226, 34)
-        sc.blit_grid(DWARF_SMITH_UP, PAL, 200, 52); sc.blit_grid(BUB_EXCL, PAL, 202, 43)
-        sc.blit_grid(HERO_BEAM, PAL, 222, 54)
-        sc.blit_grid(MER_GUARD_A, PAL, 232, 52, flip_x=True); sc.blit_grid(BUB_SPARK, PAL, 235, 43)
-        sc.blit_grid(ELF_ARCHER_SHOOT, PAL, 268, 50, flip_x=True); sc.blit_grid(BUB_EXCL, PAL, 270, 41)
-        sc.blit_grid(VFX_WATER_DOME, PAL, 221, 41)
+        sc.blit_grid(DRAGON_ROAR, pal, 218, 22)
+        sc.blit_grid(VFX_DRAGON_BREATH, pal, 226, 34)
+        sc.blit_grid(DWARF_SMITH_UP, pal, 200, 52); sc.blit_grid(BUB_EXCL, pal, 202, 43)
+        sc.blit_grid(HERO_BEAM, pal, 222, 54)
+        sc.blit_grid(MER_GUARD_A, pal, 232, 52, flip_x=True); sc.blit_grid(BUB_SPARK, pal, 235, 43)
+        sc.blit_grid(ELF_ARCHER_SHOOT, pal, 268, 50, flip_x=True); sc.blit_grid(BUB_EXCL, pal, 270, 41)
+        sc.blit_grid(VFX_WATER_DOME, pal, 221, 41)
         sc.save_png(sp, scale=2)
 
         # 3. Act 5: Hero Airborne Finishing Cross-Slash + sleek VFX
-        sc, sb, sp = make_snap("home_finisher_preview.png")
+        sc, sb, sp = make_snap("home_light_finisher_preview.png" if light_mode else "home_finisher_preview.png")
         draw_leyline_conduit(sb, [(146, 62), (176, 56), (206, 54)], "#f06d2e", "#fff3c9", wide=True)
         draw_leyline_conduit(sb, [(334, 62), (304, 56), (274, 54)], "#58b073", "#c9ffcb", wide=True)
         draw_leyline_conduit(sb, [(170, 114), (202, 92), (222, 66)], "#f7cb5e", "#fff3c9", wide=True)
@@ -2401,18 +2562,18 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
         sb.ellipse(240, 11, 18, 11, "#f7cb5e", 0.25)
         sb.ellipse(240, 32, 96, 36, "#f7cb5e", 0.14)
         sb.add(238, 0, 3, 24, "#fff3c9"); sb.add(236, 8, 3, 14, "#70d6eb")
-        sc.blit_grid(DRAGON_ROAR, PAL, 218, 22)
-        sc.blit_grid(VFX_FIRE_WAVE, PAL, 210, 34)
-        sc.blit_grid(VFX_FIRE_WAVE, PAL, 202, 40)
-        sc.blit_grid(VFX_SPIRIT_ARROW, PAL, 250, 36, flip_x=True)
-        sc.blit_grid(VFX_SPIRIT_ARROW, PAL, 248, 44, flip_x=True)
-        sc.blit_grid(VFX_CRESCENT_SLASH, PAL, 226, 26)
-        sc.blit_grid(VFX_IMPACT_STAR, PAL, 218, 30)
-        sc.blit_grid(VFX_IMPACT_CYAN, PAL, 244, 30)
-        sc.blit_grid(DWARF_SMITH_UP, PAL, 200, 52)
-        sc.blit_grid(HERO_JUMP_SLASH, PAL, 232, 24)
-        sc.blit_grid(MER_GUARD_A, PAL, 246, 54, flip_x=True)
-        sc.blit_grid(ELF_ARCHER_SHOOT, PAL, 268, 50, flip_x=True)
+        sc.blit_grid(DRAGON_ROAR, pal, 218, 22)
+        sc.blit_grid(VFX_FIRE_WAVE, pal, 210, 34)
+        sc.blit_grid(VFX_FIRE_WAVE, pal, 202, 40)
+        sc.blit_grid(VFX_SPIRIT_ARROW, pal, 250, 36, flip_x=True)
+        sc.blit_grid(VFX_SPIRIT_ARROW, pal, 248, 44, flip_x=True)
+        sc.blit_grid(VFX_CRESCENT_SLASH, pal, 226, 26)
+        sc.blit_grid(VFX_IMPACT_STAR, pal, 218, 30)
+        sc.blit_grid(VFX_IMPACT_CYAN, pal, 244, 30)
+        sc.blit_grid(DWARF_SMITH_UP, pal, 200, 52)
+        sc.blit_grid(HERO_JUMP_SLASH, pal, 232, 24)
+        sc.blit_grid(MER_GUARD_A, pal, 246, 54, flip_x=True)
+        sc.blit_grid(ELF_ARCHER_SHOOT, pal, 268, 50, flip_x=True)
         sc.save_png(sp, scale=2)
 
     return wrap_svg("0 0 480 270", "xMidYMid slice", css, "".join(parts))
@@ -2422,10 +2583,13 @@ def build_home_map(preview_path: Optional[Path] = None) -> str:
 # 3. CHAT MAP SVG (480x300) — Calm center + richly detailed elemental flanks
 # ---------------------------------------------------------------------------
 
-def build_chat_map(preview_path: Optional[Path] = None) -> str:
+def build_chat_map(preview_path: Optional[Path] = None, light_mode: bool = False) -> str:
     rng = random.Random(303)
-    canvas = PixelCanvas(480, 300, "#0d0f17") if preview_path else None
-    bg = RectBatch(canvas)
+    pal = PAL_LIGHT if light_mode else PAL
+    cmap = COLOR_MAP_LIGHT if light_mode else None
+    base_bg = "#f5f0e4" if light_mode else "#0d0f17"
+    canvas = PixelCanvas(480, 300, base_bg) if preview_path else None
+    bg = RectBatch(canvas, color_map=cmap)
 
     bg.add(0, 0, 480, 300, "#0d0f17")
     for row in range(0, 300, 20):
@@ -2479,7 +2643,7 @@ def build_chat_map(preview_path: Optional[Path] = None) -> str:
     draw_pointed_spire(bg, 206, 48, 16, 42, "#12101c", "#1b1729", "#2c2540")
     draw_pointed_spire(bg, 274, 48, 16, 42, "#12101c", "#1b1729", "#2c2540")
     bg.add(212, 0, 56, 46, "#171424")
-    dragon_chat_svg = pixel_paths(DRAGON_UP, PAL, 218, 6, canvas=canvas)
+    dragon_chat_svg = pixel_paths(DRAGON_UP, pal, 218, 6, canvas=canvas)
 
     # --- Top-Left: FIRE Caldera (richly dressed) ---
     draw_pointed_spire(bg, 26, 42, 34, 26, "#211216", "#2e181c", "#422124")
@@ -2494,35 +2658,35 @@ def build_chat_map(preview_path: Optional[Path] = None) -> str:
         bg.add(px, 24, 4, 32, "#4e587a")
     bg.add(52, 20, 54, 3, "#6e799c")
     bg.add(78, 102, 24, 16, "#2a232e"); bg.add(80, 98, 16, 6, "#45394a")
-    anvil_c = pixel_paths(ANVIL, PAL, 66, 78, canvas=canvas)
-    braz_fc = pixel_paths(SEAL_BRAZIER, PAL, 102, 68, canvas=canvas)
+    anvil_c = pixel_paths(ANVIL, pal, 66, 78, canvas=canvas)
+    braz_fc = pixel_paths(SEAL_BRAZIER, pal, 102, 68, canvas=canvas)
 
     # --- Bottom-Left: THUNDER Highland & Hero ---
-    tower_c = pixel_paths(THUNDER_TOWER, PAL, 82, 178, canvas=canvas)
-    tent_c = pixel_paths(WAR_TENT, PAL, 24, 188, canvas=canvas)
+    tower_c = pixel_paths(THUNDER_TOWER, pal, 82, 178, canvas=canvas)
+    tent_c = pixel_paths(WAR_TENT, pal, 24, 188, canvas=canvas)
     c_extra_props: List[str] = [
-        pixel_paths(DEAD_TREE, PAL, 12, 174, canvas=canvas),
-        pixel_paths(DEAD_TREE, PAL, 94, 242, canvas=canvas),
-        pixel_paths(PINE_TREE, PAL, 62, 256, canvas=canvas),
+        pixel_paths(DEAD_TREE, pal, 12, 174, canvas=canvas),
+        pixel_paths(DEAD_TREE, pal, 94, 242, canvas=canvas),
+        pixel_paths(PINE_TREE, pal, 62, 256, canvas=canvas),
     ]
     bg.add(8, 222, 14, 32, "#24293b"); bg.add(10, 214, 10, 10, "#353d57")
     bg.add(16, 242, 1, 5, "#dfe6f2"); bg.add(15, 243, 3, 1, "#f7cb5e")
     bg.add(54, 198, 2, 18, "#5c3926"); bg.add(56, 199, 6, 8, "#22468a"); bg.add(57, 201, 4, 4, "#f7cb5e")
     bg.add(32, 252, 46, 24, "#24293b"); bg.add(36, 256, 38, 16, "#313b59")
-    braz_tc = pixel_paths(SEAL_BRAZIER, PAL, 102, 206, canvas=canvas)
+    braz_tc = pixel_paths(SEAL_BRAZIER, pal, 102, 206, canvas=canvas)
 
     # --- Top-Right: FOREST Elderwood ---
     for tx, ty in [(374, 18), (384, 34), (452, 16), (458, 34), (378, 96), (434, 106)]:
-        c_extra_props.append(pixel_paths(PINE_TREE, PAL, tx, ty, canvas=canvas))
+        c_extra_props.append(pixel_paths(PINE_TREE, pal, tx, ty, canvas=canvas))
     for bx, by in [(446, 54), (448, 86), (402, 114)]:
-        c_extra_props.append(pixel_paths(THORN_BRAMBLE, PAL, bx, by, canvas=canvas))
+        c_extra_props.append(pixel_paths(THORN_BRAMBLE, pal, bx, by, canvas=canvas))
     for mx, my in [(394, 88), (416, 96), (444, 98)]:
         bg.add(mx, my, 4, 2, "#70d6eb"); bg.add(mx + 1, my - 1, 2, 1, "#c2f7ff"); bg.add(mx + 1, my + 2, 2, 2, "#c7e2f2")
-    tree_c = pixel_paths(WORLD_TREE_CANOPY, PAL, 396, 20, canvas=canvas)
+    tree_c = pixel_paths(WORLD_TREE_CANOPY, pal, 396, 20, canvas=canvas)
     bg.add(374, 72, 92, 10, "#382218")
     for ex in range(376, 462, 5):
         bg.add(ex, 73, 4, 8, "#5c3926")
-    braz_ec = pixel_paths(SEAL_BRAZIER, PAL, 368, 68, canvas=canvas)
+    braz_ec = pixel_paths(SEAL_BRAZIER, pal, 368, 68, canvas=canvas)
 
     # --- Bottom-Right: WATER Moonlake ---
     bg.add(370, 178, 100, 12, "#2a3548"); bg.add(374, 180, 92, 8, "#5c7594"); bg.add(376, 180, 88, 2, "#c7e2f2")
@@ -2537,7 +2701,7 @@ def build_chat_map(preview_path: Optional[Path] = None) -> str:
         bg.ellipse(lx, ly, 4, 2, "#39825c"); bg.add(lx, ly - 1, 2, 1, "#ff9ea8")
     # Tide Crystal pedestal
     bg.add(426, 182, 12, 10, "#5c7594"); bg.add(430, 172, 4, 10, "#70d6eb"); bg.add(431, 173, 2, 7, "#c2f7ff")
-    braz_wc = pixel_paths(SEAL_BRAZIER, PAL, 368, 206, canvas=canvas)
+    braz_wc = pixel_paths(SEAL_BRAZIER, pal, 368, 206, canvas=canvas)
 
     css = """
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -2622,17 +2786,17 @@ def build_chat_map(preview_path: Optional[Path] = None) -> str:
     draw_leyline_conduit(c_ley_rb, [(366, 210), (334, 150), (258, 44)], "#70d6eb", "#c2f7ff", wide=True)
 
     c_fare_svg = (
-        pixel_paths(BUB_SWORD, PAL, 36, 52)
-        + pixel_paths(BUB_SPARK, PAL, 70, 202)
-        + pixel_paths(BUB_SPARK, PAL, 378, 52)
-        + pixel_paths(BUB_MUSIC, PAL, 382, 188)
+        pixel_paths(BUB_SWORD, pal, 36, 52)
+        + pixel_paths(BUB_SPARK, pal, 70, 202)
+        + pixel_paths(BUB_SPARK, pal, 378, 52)
+        + pixel_paths(BUB_MUSIC, pal, 382, 188)
     )
 
     c_slash_svg = (
         rect(238, 0, 3, 18, "#fff3c9")
-        + pixel_paths(VFX_CRESCENT_SLASH, PAL, 226, 8)
-        + pixel_paths(VFX_IMPACT_STAR, PAL, 218, 12)
-        + pixel_paths(VFX_IMPACT_CYAN, PAL, 246, 14)
+        + pixel_paths(VFX_CRESCENT_SLASH, pal, 226, 8)
+        + pixel_paths(VFX_IMPACT_STAR, pal, 218, 12)
+        + pixel_paths(VFX_IMPACT_CYAN, pal, 246, 14)
     )
 
     c_chain_a_rb = RectBatch()
@@ -2673,62 +2837,62 @@ def build_chat_map(preview_path: Optional[Path] = None) -> str:
         group(rect(-2, -2, 4, 4, "#58b073") + rect(-1, -1, 2, 2, "#c9ffcb"), cls="c-e-pulse"),
         group(rect(-2, -2, 4, 4, "#f7cb5e") + rect(-1, -1, 2, 2, "#fff3c9"), cls="c-t-pulse"),
         group(rect(-2, -2, 4, 4, "#70d6eb") + rect(-1, -1, 2, 2, "#c2f7ff"), cls="c-w-pulse"),
-        group(pixel_paths(DRAGON_ROAR, PAL, 218, 6), cls="c-raid-boss"),
-        group(pixel_paths(VFX_DRAGON_BREATH, PAL, 226, 18), cls="c-raid-breath"),
-        group(pixel_paths(VFX_WATER_DOME, PAL, 221, 26), cls="c-raid-dome"),
+        group(pixel_paths(DRAGON_ROAR, pal, 218, 6), cls="c-raid-boss"),
+        group(pixel_paths(VFX_DRAGON_BREATH, pal, 226, 18), cls="c-raid-breath"),
+        group(pixel_paths(VFX_WATER_DOME, pal, 221, 26), cls="c-raid-dome"),
         group(c_slash_svg, cls="c-raid-slash"),
         group(c_chain_a_rb.to_svg(), cls="c-raid-chain-a"),
         group(c_chain_b_rb.to_svg(), cls="c-raid-chain-b"),
         group(c_flank_rb.to_svg(), cls="c-raid-flank"),
-        group(pixel_paths(DWARF_SMITH_A, PAL), cls="cf-sm"),
-        pixel_paths(DWARF_GUARD_A, PAL, 34, 62, flip_x=True, canvas=canvas),
-        group(pixel_paths(MAGMA_A, PAL), cls="cf-mag"),
-        group(pixel_paths(HERO_A, PAL, flip_x=True), cls="ct-hero"),
-        pixel_paths(CLERIC_A, PAL, 68, 212, canvas=canvas),
-        group(pixel_paths(SKEL_A, PAL), cls="ct-skel"),
+        group(pixel_paths(DWARF_SMITH_A, pal), cls="cf-sm"),
+        pixel_paths(DWARF_GUARD_A, pal, 34, 62, flip_x=True, canvas=canvas),
+        group(pixel_paths(MAGMA_A, pal), cls="cf-mag"),
+        group(pixel_paths(HERO_A, pal, flip_x=True), cls="ct-hero"),
+        pixel_paths(CLERIC_A, pal, 68, 212, canvas=canvas),
+        group(pixel_paths(SKEL_A, pal), cls="ct-skel"),
         group(rect(91, 152, 3, 28, "#fff3c9") + rect(89, 168, 3, 18, "#70d6eb"), cls="ct-bolt"),
-        group(pixel_paths(ELF_ARCHER_A, PAL), cls="ce-arch"),
-        pixel_paths(ELF_DRUID_A, PAL, 376, 62, canvas=canvas),
-        group(pixel_paths(GOBLIN_A, PAL, flip_x=True), cls="ce-gob"),
-        group(pixel_paths(FAIRY_A, PAL), cls="wing-a", transform="translate(414 26)"),
-        group(pixel_paths(MER_GUARD_A, PAL), cls="cw-gd"),
-        pixel_paths(MER_SINGER_A, PAL, 380, 198, canvas=canvas),
-        group(pixel_paths(JELLY_A, PAL), cls="cw-jel"),
+        group(pixel_paths(ELF_ARCHER_A, pal), cls="ce-arch"),
+        pixel_paths(ELF_DRUID_A, pal, 376, 62, canvas=canvas),
+        group(pixel_paths(GOBLIN_A, pal, flip_x=True), cls="ce-gob"),
+        group(pixel_paths(FAIRY_A, pal), cls="wing-a", transform="translate(414 26)"),
+        group(pixel_paths(MER_GUARD_A, pal), cls="cw-gd"),
+        pixel_paths(MER_SINGER_A, pal, 380, 198, canvas=canvas),
+        group(pixel_paths(JELLY_A, pal), cls="cw-jel"),
     ]
 
     if canvas:
-        canvas.blit_grid(DWARF_SMITH_DOWN, PAL, 60, 68)
-        canvas.blit_grid(MAGMA_A, PAL, 20, 72)
-        canvas.blit_grid(HERO_BEAM, PAL, 44, 214, flip_x=True)
-        canvas.blit_grid(SKEL_A, PAL, 22, 215)
-        canvas.blit_grid(ELF_ARCHER_SHOOT, PAL, 412, 62)
-        canvas.blit_grid(GOBLIN_A, PAL, 444, 64, flip_x=True)
-        canvas.blit_grid(MER_GUARD_A, PAL, 416, 200)
-        canvas.blit_grid(JELLY_A, PAL, 436, 222)
-        canvas.blit_grid(FAIRY_A, PAL, 414, 26)
+        canvas.blit_grid(DWARF_SMITH_DOWN, pal, 60, 68)
+        canvas.blit_grid(MAGMA_A, pal, 20, 72)
+        canvas.blit_grid(HERO_BEAM, pal, 44, 214, flip_x=True)
+        canvas.blit_grid(SKEL_A, pal, 22, 215)
+        canvas.blit_grid(ELF_ARCHER_SHOOT, pal, 412, 62)
+        canvas.blit_grid(GOBLIN_A, pal, 444, 64, flip_x=True)
+        canvas.blit_grid(MER_GUARD_A, pal, 416, 200)
+        canvas.blit_grid(JELLY_A, pal, 436, 222)
+        canvas.blit_grid(FAIRY_A, pal, 414, 26)
         canvas.save_png(preview_path, scale=2)
         # Render sleek Chat Climax preview snapshot
-        cc = PixelCanvas(480, 300, "#0d0f17")
+        cc = PixelCanvas(480, 300, base_bg)
         cc.buf[:] = canvas.buf
         cb = RectBatch(cc)
         draw_leyline_conduit(cb, [(114, 72), (176, 36), (218, 28)], "#f06d2e", "#fff3c9", wide=True)
         draw_leyline_conduit(cb, [(366, 72), (304, 36), (262, 28)], "#58b073", "#c9ffcb", wide=True)
         draw_leyline_conduit(cb, [(114, 210), (146, 150), (222, 44)], "#f7cb5e", "#fff3c9", wide=True)
         draw_leyline_conduit(cb, [(366, 210), (334, 150), (258, 44)], "#70d6eb", "#c2f7ff", wide=True)
-        cc.blit_grid(DRAGON_ROAR, PAL, 218, 6)
+        cc.blit_grid(DRAGON_ROAR, pal, 218, 6)
         cb.add(238, 0, 3, 18, "#fff3c9")
-        cc.blit_grid(VFX_CRESCENT_SLASH, PAL, 226, 8)
-        cc.blit_grid(VFX_IMPACT_STAR, PAL, 218, 12)
-        cc.blit_grid(VFX_IMPACT_CYAN, PAL, 246, 14)
+        cc.blit_grid(VFX_CRESCENT_SLASH, pal, 226, 8)
+        cc.blit_grid(VFX_IMPACT_STAR, pal, 218, 12)
+        cc.blit_grid(VFX_IMPACT_CYAN, pal, 246, 14)
         for fx, fy, fc in [(24, 54, "#f7cb5e"), (68, 42, "#f06d2e"), (36, 196, "#f7cb5e"), (392, 46, "#8ce09b"), (448, 222, "#c2f7ff")]:
             cb.add(fx, fy, 2, 2, fc)
-        cc.save_png(preview_path.with_name("chat_climax_preview.png"), scale=2)
+        cc.save_png(preview_path.with_name("chat_light_climax_preview.png" if light_mode else "chat_climax_preview.png"), scale=2)
 
     return wrap_svg("0 0 480 300", "xMidYMid slice", css, "".join(parts))
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate Dark Realm RPG pixel-art SVG assets.")
+    parser = argparse.ArgumentParser(description="Generate Dark Realm RPG pixel-art SVG assets (Dark + Light).")
     parser.add_argument("--preview", type=Path, default=None, help="Optional directory to export 2x PNG preview snapshots.")
     args = parser.parse_args()
 
@@ -2738,9 +2902,18 @@ def main() -> None:
         preview_dir.mkdir(parents=True, exist_ok=True)
 
     logo = build_logo((preview_dir / "logo_preview.png") if preview_dir else None)
-    home = build_home_map((preview_dir / "home_preview.png") if preview_dir else None)
-    chat = build_chat_map((preview_dir / "chat_preview.png") if preview_dir else None)
-    for name, content in [("logo.svg", logo), ("home-map.svg", home), ("chat-map.svg", chat)]:
+    home_dark = build_home_map((preview_dir / "home_preview.png") if preview_dir else None, light_mode=False)
+    chat_dark = build_chat_map((preview_dir / "chat_preview.png") if preview_dir else None, light_mode=False)
+    home_light = build_home_map((preview_dir / "home_light_preview.png") if preview_dir else None, light_mode=True)
+    chat_light = build_chat_map((preview_dir / "chat_light_preview.png") if preview_dir else None, light_mode=True)
+
+    for name, content in [
+        ("logo.svg", logo),
+        ("home-map.svg", home_dark),
+        ("chat-map.svg", chat_dark),
+        ("home-map-light.svg", home_light),
+        ("chat-map-light.svg", chat_light),
+    ]:
         p = ASSETS_DIR / name
         p.write_text(content, encoding="utf-8", newline="\n")
         print(f"Wrote {p} ({p.stat().st_size:,} bytes)")

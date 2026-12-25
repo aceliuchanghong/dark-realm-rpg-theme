@@ -1,0 +1,57 @@
+{
+  "id": "dark-realm-rpg-light",
+  "label": "Dark Realm RPG",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5f0e4",
+    "foreground": "#1f2433",
+    "primary": "#9c5616",
+    "primaryForeground": "#fbf8f1",
+    "codeForeground": "#8c4512",
+    "sidebar": "#ece5d5",
+    "card": "#fdfbf5",
+    "homeGlow": "#d98a3c26",
+    "border": "#4e587a26",
+    "cardBorder": "#9c561633",
+    "link": "#186685",
+    "success": "#1f6e43",
+    "warning": "#8f5a0d",
+    "error": "#b5283a",
+    "sidebarStrong": "#e2d9c5",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#353d574d",
+    "cardBorderStrong": "#9c561666"
+  },
+  "syntax": {
+    "comment": "#5b647d",
+    "punctuation": "#4f5870",
+    "property": "#176482",
+    "deleted": "#b5283a",
+    "inserted": "#1f6e43",
+    "tag": "#ad362b",
+    "constant": "#944c12",
+    "number": "#9c5616",
+    "string": "#216b3f",
+    "attrName": "#875014",
+    "builtin": "#14667d",
+    "operator": "#6c3599",
+    "variable": "#1f2433",
+    "attrValue": "#216b3f",
+    "keyword": "#6f2fa3",
+    "function": "#8f540e",
+    "className": "#126b68",
+    "regex": "#a63e1f"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-map-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-map-light.svg",
+      "rendering": "pixelated",
+      "opacity": 0.34
+    }
+  }
+}
