@@ -1,0 +1,7 @@
+{
+  "name": "dark-realm-rpg-theme",
+  "displayName": "Dark Realm RPG",
+  "description": "Retro dark pixel-art RPG world with four elemental realms (Fire, Forest, Thunder, Water), multi-race characters, monsters, interconnected leylines, and a rare 6-act Four-Realm Grand Convergence boss battle with Elder farewells and companion team combos.",
+  "logo": "assets/logo.svg",
+  "version": "2.2.0"
+}
